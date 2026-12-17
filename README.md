@@ -1,6 +1,6 @@
 # Dissecting FATHMM-cancer
 
-The code for CS 466 (Introduction to Bioinformatics) course project. Reimplementing
+The code for CS 466 course project. Reimplementing
 FATHMM-cancer (Shihab et al., 2013) and decomposing its score into its
 conservation and domain-weight components, evaluated on the benchmarks of
 Raimondi et al. (2021).
