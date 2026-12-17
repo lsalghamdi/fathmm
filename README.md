@@ -25,7 +25,7 @@ None of the data is in this repository. Download into `data/`:
 
 | File | Source |
 |---|---|
-| `raimondi/*.txt` | Additional file 1 of Raimondi et al. (2021), doi:10.1186/s12915-020-00930-0 |
+| `raimondi/*.txt` | Additional file 1 of Raimondi et al. (2021). https://link.springer.com/article/10.1186/s12915-020-00930-0#Sec18 |
 | `fathmm.v2.3.SQL.gz` | http://fathmm.biocompute.org.uk |
 | `Ensembl79_homo_cancer_variation_protein.txt` | CanProVar 2.0 |
 | `humsavar.txt` | UniProt |
