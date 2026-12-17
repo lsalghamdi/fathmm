@@ -3,7 +3,7 @@
 The code for CS 466 course project. Reimplementing
 FATHMM-cancer (Shihab et al., 2013) and decomposing its score into its
 conservation and domain-weight components, evaluated on the benchmarks of
-Raimondi et al. (2021).
+Raimondi et al. (2021). The report can be found [here](project_report.pdf).
 
 ## The notebooks
 
